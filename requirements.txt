@@ -1,0 +1,8 @@
+langchain-groq>=0.3.2
+langchain-core>=0.3.74
+langgraph>=0.4.1
+fastapi>=0.115.12
+uvicorn>=0.34.2
+pydantic>=2.11.3
+tavily-python>=0.5.1
+python-dotenv>=1.1.0
